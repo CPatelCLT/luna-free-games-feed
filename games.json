@@ -1,30 +1,45 @@
 {
-  "updated": "2026-12-17T23:00:00+00:00",
+  "updated": "2026-12-17T22:59:38+00:00",
   "games": [
     {
-      "title": "Bloodshed",
+      "title": "BloodshedClaim game",
       "url": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed",
-      "platform": "epic"
+      "platform": ""
     },
     {
-      "title": "Arcadia Fallen",
+      "title": "Arcadia FallenClaim game",
       "url": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
-      "platform": "aga"
+      "platform": ""
     },
     {
-      "title": "Werewolf: The Apocalypse - Earthblood",
+      "title": "Werewolf: The Apocalypse - EarthbloodClaim game",
       "url": "https://luna.amazon.com/claims/werewolf-the-apocalypse-earthblood-epic/dp/amzn1.pg.item.51cac85b-21fe-4e69-b048-3c70dfaf50d3",
-      "platform": "epic"
+      "platform": ""
     },
     {
-      "title": "CLeM",
+      "title": "CLeMClaim game",
       "url": "https://luna.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163",
-      "platform": "epic"
+      "platform": ""
     },
     {
-      "title": "WarBreeds",
+      "title": "WarBreedsClaim game",
       "url": "https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4",
-      "platform": "gog"
+      "platform": ""
+    },
+    {
+      "title": "The Coma 2B: CatacombClaim game",
+      "url": "https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b",
+      "platform": ""
+    },
+    {
+      "title": "Abriss: Build to DestroyClaim game",
+      "url": "https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
+      "platform": ""
+    },
+    {
+      "title": "Warhammer 40,000: Space Marine - Master Crafted EditionClaim game",
+      "url": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab",
+      "platform": ""
     }
   ]
 }
