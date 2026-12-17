@@ -46,12 +46,15 @@ def main() -> int:
     games = {}
     for a in anchors:
         href = a["href"].split("?")[0].split("#")[0]
-        if "/claims/" not in href or not ITEM_RE.search(href):
+        m = re.search(r"/claims/([^/]+)/dp/amzn1\.pg\.item\.", href)
+        if not m:
             continue
-        text = " ".join(a["text"].split())
+        slug = m.group(1)
+        # Each claim card is a single anchor whose text also contains the
+        # nested button label ("BloodshedClaim game"); strip it.
+        text = re.sub(r"\s*Claim game\s*$", "", " ".join(a["text"].split())).strip()
         if not text or text.lower().startswith("claim"):
-            continue  # skip the "Claim X" button duplicates
-        slug = href.rstrip("/").split("/")[-2]
+            continue  # skip pure button anchors
         parts = slug.rsplit("-", 1)
         platform = parts[-1] if len(parts) == 2 and parts[-1] in KNOWN_PLATFORMS else ""
         games.setdefault(href, {"title": text, "url": href, "platform": platform})
