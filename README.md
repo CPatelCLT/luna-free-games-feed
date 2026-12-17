@@ -5,9 +5,14 @@ page (<https://luna.amazon.com/claims/home>).
 
 Amazon serves only a bot-protection shell to plain HTTP clients, so a GitHub
 Action renders the page in headless Chromium every 6 hours (and on manual
-dispatch) and commits `games.json` here. Home Assistant polls the raw file:
+dispatch) and commits `games.json` here. Home Assistant polls the file through
+GitHub Pages, which serves it as `application/json`:
 
-<https://raw.githubusercontent.com/CPatelCLT/luna-free-games-feed/main/games.json>
+<https://cpatelclt.github.io/luna-free-games-feed/games.json>
+
+(Not the `raw.githubusercontent.com` URL: that host serves `text/plain`, which
+Home Assistant hands to templates unparsed and which silently breaks
+`json_attributes` on REST sensors.)
 
 Shape:
 
