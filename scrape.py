@@ -4,12 +4,21 @@ Renders https://luna.amazon.com/claims/home in headless Chromium (plain HTTP
 gets an Amazon bot-protection shell), extracts every claimable item link
 (/claims/<slug>/dp/amzn1.pg.item.<id>), and writes games.json:
 
-    {"updated": "<iso8601>", "games": [{"title": ..., "url": ..., "platform": ...}]}
+    {"updated": "<iso8601>", "games": [{"title": ..., "url": ..., "platform": ...,
+                                        "first_seen": "<iso8601>"}]}
+
+`first_seen` is the UTC time this title first appeared on the claims page,
+tracked cumulatively in history.json (title -> first_seen). Titles that
+rotate off the page keep their original first_seen forever, so downstream
+consumers (the Home Assistant notify automation) can tell genuinely new
+games from ones that merely rotated back in, without storing an unbounded
+history themselves.
 
 Exits non-zero when nothing is found so the last good feed stays in place.
 """
 
 import json
+import os
 import re
 import sys
 from datetime import datetime, timezone
@@ -17,6 +26,7 @@ from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
 
 URL = "https://luna.amazon.com/claims/home"
+HISTORY_FILE = "history.json"
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -59,8 +69,28 @@ def main() -> int:
         platform = parts[-1] if len(parts) == 2 and parts[-1] in KNOWN_PLATFORMS else ""
         games.setdefault(href, {"title": text, "url": href, "platform": platform})
 
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+    # Cumulative history: title -> first_seen. Titles that rotate off the
+    # claims page keep their original first_seen forever so consumers can
+    # distinguish genuinely new games from rotated-back ones.
+    history = {}
+    if os.path.exists(HISTORY_FILE):
+        try:
+            with open(HISTORY_FILE, encoding="utf-8") as fh:
+                history = json.load(fh)
+        except (json.JSONDecodeError, OSError) as exc:
+            print(f"warning: unreadable {HISTORY_FILE} ({exc}); starting fresh", file=sys.stderr)
+            history = {}
+
+    new_titles = [t for t in games if t not in history]
+    for title in games:
+        history.setdefault(title, now)
+    for g in games.values():
+        g["first_seen"] = history[g["title"]]
+
     feed = {
-        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "updated": now,
         "games": list(games.values()),
     }
     if not feed["games"]:
@@ -69,9 +99,12 @@ def main() -> int:
     with open("games.json", "w", encoding="utf-8") as fh:
         json.dump(feed, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
-    print(f"wrote {len(feed['games'])} games")
+    with open(HISTORY_FILE, "w", encoding="utf-8") as fh:
+        json.dump(history, fh, indent=2, ensure_ascii=False, sort_keys=True)
+        fh.write("\n")
+    print(f"wrote {len(feed['games'])} games ({len(new_titles)} new: {new_titles or '-'})")
     for g in feed["games"]:
-        print(f"  - {g['title']} [{g['platform']}]")
+        print(f"  - {g['title']} [{g['platform']}] first_seen={g['first_seen']}")
     return 0
 
 
