@@ -1,0 +1,22 @@
+# luna-free-games-feed
+
+Public JSON feed of the claimable free games on Amazon Luna's Prime claims
+page (<https://luna.amazon.com/claims/home>).
+
+Amazon serves only a bot-protection shell to plain HTTP clients, so a GitHub
+Action renders the page in headless Chromium every 6 hours (and on manual
+dispatch) and commits `games.json` here. Home Assistant polls the raw file:
+
+<https://raw.githubusercontent.com/CPatelCLT/luna-free-games-feed/main/games.json>
+
+Shape:
+
+```json
+{
+  "updated": "2026-12-17T23:00:00+00:00",
+  "games": [{ "title": "Bloodshed", "url": "https://luna.amazon.com/claims/...", "platform": "epic" }]
+}
+```
+
+If a scrape finds nothing (bot wall / layout change) the script exits non-zero
+and the last good feed stays in place.

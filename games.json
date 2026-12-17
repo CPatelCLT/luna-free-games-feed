@@ -1,0 +1,30 @@
+{
+  "updated": "2026-12-17T23:00:00+00:00",
+  "games": [
+    {
+      "title": "Bloodshed",
+      "url": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed",
+      "platform": "epic"
+    },
+    {
+      "title": "Arcadia Fallen",
+      "url": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
+      "platform": "aga"
+    },
+    {
+      "title": "Werewolf: The Apocalypse - Earthblood",
+      "url": "https://luna.amazon.com/claims/werewolf-the-apocalypse-earthblood-epic/dp/amzn1.pg.item.51cac85b-21fe-4e69-b048-3c70dfaf50d3",
+      "platform": "epic"
+    },
+    {
+      "title": "CLeM",
+      "url": "https://luna.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163",
+      "platform": "epic"
+    },
+    {
+      "title": "WarBreeds",
+      "url": "https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4",
+      "platform": "gog"
+    }
+  ]
+}
