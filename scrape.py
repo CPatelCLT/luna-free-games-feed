@@ -83,9 +83,10 @@ def main() -> int:
             print(f"warning: unreadable {HISTORY_FILE} ({exc}); starting fresh", file=sys.stderr)
             history = {}
 
-    new_titles = [t for t in games if t not in history]
-    for title in games:
-        history.setdefault(title, now)
+    # `games` is keyed by claim URL, so iterate .values() for titles.
+    new_titles = [g["title"] for g in games.values() if g["title"] not in history]
+    for g in games.values():
+        history.setdefault(g["title"], now)
     for g in games.values():
         g["first_seen"] = history[g["title"]]
 
