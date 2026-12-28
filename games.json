@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-28T06:42:23+00:00",
+  "updated": "2026-12-28T22:31:12+00:00",
   "games": [
-    {
-      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
-      "url": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab",
-      "platform": "epic",
-      "first_seen": "2026-12-17T23:02:31+00:00"
-    },
-    {
-      "title": "Bloodshed",
-      "url": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed",
-      "platform": "epic",
-      "first_seen": "2026-12-17T23:02:31+00:00"
-    },
-    {
-      "title": "Arcadia Fallen",
-      "url": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
-      "platform": "aga",
-      "first_seen": "2026-12-17T23:02:31+00:00"
-    },
-    {
-      "title": "WarBreeds",
-      "url": "https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4",
-      "platform": "gog",
-      "first_seen": "2026-12-17T23:02:31+00:00"
-    },
     {
       "title": "Unrailed!",
       "url": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89",
@@ -41,6 +17,24 @@
       "title": "Abriss: Build to Destroy",
       "url": "https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
       "platform": "epic",
+      "first_seen": "2026-12-17T23:02:31+00:00"
+    },
+    {
+      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+      "url": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab",
+      "platform": "epic",
+      "first_seen": "2026-12-17T23:02:31+00:00"
+    },
+    {
+      "title": "Bloodshed",
+      "url": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed",
+      "platform": "epic",
+      "first_seen": "2026-12-17T23:02:31+00:00"
+    },
+    {
+      "title": "WarBreeds",
+      "url": "https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4",
+      "platform": "gog",
       "first_seen": "2026-12-17T23:02:31+00:00"
     }
   ]
