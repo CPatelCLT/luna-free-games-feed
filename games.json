@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-29T07:12:53+00:00",
+  "updated": "2026-12-29T20:00:03+00:00",
   "games": [
-    {
-      "title": "Unrailed!",
-      "url": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89",
-      "platform": "epic",
-      "first_seen": "2026-12-22T23:10:46+00:00"
-    },
-    {
-      "title": "The Coma 2B: Catacomb",
-      "url": "https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b",
-      "platform": "epic",
-      "first_seen": "2026-12-17T23:02:31+00:00"
-    },
     {
       "title": "Abriss: Build to Destroy",
       "url": "https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c",
@@ -35,6 +23,24 @@
       "title": "WarBreeds",
       "url": "https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4",
       "platform": "gog",
+      "first_seen": "2026-12-17T23:02:31+00:00"
+    },
+    {
+      "title": "Construction Simulator 3",
+      "url": "https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9",
+      "platform": "gog",
+      "first_seen": "2026-12-29T20:00:03+00:00"
+    },
+    {
+      "title": "Unrailed!",
+      "url": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89",
+      "platform": "epic",
+      "first_seen": "2026-12-22T23:10:46+00:00"
+    },
+    {
+      "title": "The Coma 2B: Catacomb",
+      "url": "https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b",
+      "platform": "epic",
       "first_seen": "2026-12-17T23:02:31+00:00"
     }
   ]
